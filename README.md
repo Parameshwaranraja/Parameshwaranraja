@@ -2,7 +2,7 @@
 <h3 align="center">Java Full Stack Developer | Spring Boot • React • MySQL</h3>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/YOUR-LINKEDIN-HANDLE" target="_blank">
+  <a href="www.linkedin.com/in/parameshwaranraja" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
   <a href="mailto:parameshwaran587@gmail.com">
