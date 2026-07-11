@@ -65,8 +65,8 @@ A personal finance tracking app with full CRUD functionality.
 ### 📊 GitHub Stats
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Parameshwaranraja&show_icons=true&theme=default&hide_border=true&cache_seconds=86400" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Parameshwaranraja&layout=compact&hide_border=true&cache_seconds=86400" />
+  <img height="165" src="https://github-readme-stats-nine-mocha-84.vercel.app/api?username=Parameshwaranraja&show_icons=true&theme=default&hide_border=true" />
+  <img height="165" src="https://github-readme-stats-nine-mocha-84.vercel.app/api/top-langs/?username=Parameshwaranraja&layout=compact&hide_border=true" />
 </p>
 
 <p align="center">
