@@ -5,7 +5,7 @@
   <a href="https://www.linkedin.com/in/YOUR-LINKEDIN-HANDLE" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
-  <a href="mailto:YOUR-EMAIL@example.com">
+  <a href="mailto:parameshwaran587@gmail.com">
     <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
   </a>
   <a href="https://YOUR-PORTFOLIO-LINK" target="_blank">
@@ -45,7 +45,7 @@
 
 ### 📌 Featured Projects
 
-#### 🔹 [saraṇi — AI-Powered Job Portal](https://github.com/Parameshwaranraja/YOUR-SARANI-REPO)
+#### 🔹 [AI-Powered Job Portal](https://github.com/Parameshwaranraja/YOUR-SARANI-REPO)
 A full-stack job portal with role-based access (Candidate / Recruiter / Admin), AI-driven resume-to-job matching, and a custom-built SVG match dial UI.
 - **Stack:** Spring Boot, Spring Security, JWT, Spring AOP, React, MySQL, PDFBox
 - **Highlight:** Integrated the Anthropic API for AI-powered resume matching, with a keyword-overlap fallback for reliability
